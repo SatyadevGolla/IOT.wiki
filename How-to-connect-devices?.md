@@ -3,6 +3,8 @@ DHT11 sensor gives humidity and temperature data. The pin interface looks like:
 ### _**DHT11 Image:**_
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/DHT_11.jpg)
 
+There are two different versions of the DHT11 sensors. One type has four pins, and the other type has three pins. The DHT11 we have used is a 4-pin sensor, these pins are VCC, DATA, GND and one pin is not in use (NC - Not Connected) shown in fig above.
+
 ### _**Example Interface/Circuit:**_
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Interface.png)
 
