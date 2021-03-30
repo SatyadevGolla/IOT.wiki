@@ -9,6 +9,7 @@ _**Example Interface/Circuit:**_
 **Wiring the DHT11 to Node MCU:**
 
 Before wiring:
+
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_before.png)
 
 1. VCC : Voltage Common Collector
@@ -21,7 +22,8 @@ Before wiring:
 **Pin 3** of the DHT11 goes into Ground Pin (GND) of the NodeMCU.
 
 After wiring:
-https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after.png
+
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after.png)
 
 Once we wire the above mentioned, we can then connect the USB port of NodeMCU to Laptop.
 
