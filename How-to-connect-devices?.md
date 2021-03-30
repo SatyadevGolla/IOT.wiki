@@ -1,14 +1,14 @@
 DHT11 sensor gives humidity and temperature data. The pin interface looks like:
 
-_**DHT11 Image:**_
+### _**DHT11 Image:**_
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/DHT_11.jpg)
 
-_**Example Interface/Circuit:**_
+### _**Example Interface/Circuit:**_
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Interface.png)
 
 **Wiring the DHT11 to Node MCU:**
 
-Before wiring:
+### Before wiring:
 
 ![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_before.png)
 
@@ -21,15 +21,15 @@ Before wiring:
 3. Ground - Pin 3 of the DHT11 goes into the Ground Pin (GND) of the NodeMCU. (Black wire).
 **Pin 3** of the DHT11 goes into Ground Pin (GND) of the NodeMCU.
 
-After wiring:
+### After wiring:
 
-![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after.png)
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after_2.png)
 
 Once we wire the above mentioned, we can then connect the USB port of NodeMCU to Laptop.
 
 Also, before we use the DHT11 with NodeMCU, we need to install the DHTLib library. It has all the functions needed to get the humidity and temperature readings from the sensor.
 
-**Snippets from the code:**
+### **Snippets from the code:**
 1. We use the DHT library in the code by writing the following line:
 #include<DHT.h>
 
