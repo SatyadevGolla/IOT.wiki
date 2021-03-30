@@ -1,30 +1,42 @@
 DHT11 sensor gives humidity and temperature data. The pin interface looks like:
 
-// DHT11 Image //
+_**DHT11 Image:**_
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/DHT_11.jpg)
 
+_**Example Interface/Circuit:**_
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Interface.png)
 
-Wiring the DHT11 to Node MCU:
+**Wiring the DHT11 to Node MCU:**
 
-VCC : Voltage Common Collector
+Before wiring:
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_before.png)
 
-Pin 1 of the DHT11 goes into +3v of the NodeMCU.
+1. VCC : Voltage Common Collector
+**Pin 1** of the DHT11 goes into +3v of the NodeMCU.
 
-Data Out to Digital Pin D33:
+2. Data Out to Digital Pin D33:
+**Pin 2** of the DHT11 goes into Digital Pin D33 of the NodeMCU. //
 
-Pin 2 of the DHT11 goes into Digital Pin D33 of the NodeMCU. //
+3. Ground - Pin 3 of the DHT11 goes into the Ground Pin (GND) of the NodeMCU. (Black wire).
+**Pin 3** of the DHT11 goes into Ground Pin (GND) of the NodeMCU.
 
-Ground - Pin 3 of the DHT11 goes into the Ground Pin (GND) of the NodeMCU. (Black wire).
+After wiring:
+https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after.png
 
-Pin 3 of the DHT11 goes into Ground Pin (GND) of the NodeMCU.
+Once we wire the above mentioned, we can then connect the USB port of NodeMCU to Laptop.
 
 Also, before we use the DHT11 with NodeMCU, we need to install the DHTLib library. It has all the functions needed to get the humidity and temperature readings from the sensor.
 
-We use the DHT library in the code by writing the following line:
+**Snippets from the code:**
+1. We use the DHT library in the code by writing the following line:
 #include<DHT.h>
 
-Then define the digital pin in which the DHT11 is connected to.
+2. We also need to define the type of DHT Sensor. Since we're using a DHT11 sensor, we can write like this.
+#define DHTPIN 33 // Digital pin connected to the DHT sensor. 33 is the pin used.
 
-#define DHTPIN 33     // Digital pin connected to the DHT sensor
+3. Then define the DHT parameter to Initialize DHT sensor.
+DHT dht(DHT_PIN, DHT_TYPE);
 
+4. Inside the void setup function, It is written to initialize the Serial Communication and the DHT Sensor.
 
-Once we wire the above mentioned, we can then connect the USB port of NodeMCU to Laptop.
+5. A function named 'loop' to return humidity and temperature recursively.
