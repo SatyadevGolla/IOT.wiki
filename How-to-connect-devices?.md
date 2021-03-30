@@ -23,7 +23,7 @@ DHT11 sensor gives humidity and temperature data. The pin interface looks like:
 
 ### After wiring:
 
-![](https://github.com/SatyadevGolla/IOT/blob/main/Images/Wiring_after_2.png)
+![](https://github.com/SatyadevGolla/IOT/blob/main/Images/After_Wiring.jpg)
 
 Once we wire the above mentioned, we can then connect the USB port of NodeMCU to Laptop.
 
